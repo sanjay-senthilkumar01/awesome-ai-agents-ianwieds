@@ -614,7 +614,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Ailoy](https://github.com/brekkylab/ailoy) - Agent builder that gives every agent its own microVM sandbox.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source cloud sandboxes where agents run code and tools in isolation.
 - [Greywall](https://github.com/GreyhavenHQ/greywall) - Sandbox for coding agents that blocks everything by default, enforced by the kernel.
-- [Sandscale](https://sandscale.dev/) - Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
+
 - [Vetto](https://github.com/shleder/vetto) - Daemon-less OS sandbox for coding agents such as Codex and Claude Code.
 
 ### Runtimes and deployment
@@ -757,6 +757,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Ontheia](https://github.com/Ontheia/ontheia) - Self-hosted multi-user agent platform with MCP tools and workflows.
 - [Promptly](https://www.trypromptly.com/) - No-code builder for generative AI apps and agents.
 - [Relevance AI](https://relevanceai.com) - Platform for building teams of agents for sales, support and research.
+- [Sandscale](https://sandscale.dev/) - Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 - [Taskade](https://www.taskade.com/) - Workspace for building agents, workflows and small apps.
 - [Wordware](https://www.wordware.ai) - Hosted IDE where domain experts and engineers build task-specific agents.
 - [Zapier Agents](https://zapier.com/agents) - Agents that act across thousands of connected apps through Zapier.
